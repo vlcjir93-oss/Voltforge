@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voltforge</title>
+<meta name="description" content="Školní návrh herního PC pro Honzu Berana za 50 000 Kč: zadání, sestava s cenami a odkazy, rozpočet a splnění požadavků.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="glow a"></div><div class="glow b"></div>
+<header><div class="wrap"><nav aria-label="Sekce">
+  <a href="#top" class="logo" id="top">Volt<i>forge</i></a>
+  <div class="links"><a href="#zadani">Zadání</a><a href="#sestava">Sestava</a><a href="#rozpocet">Rozpočet</a><a href="#kontrola">Splnění zadání</a></div>
+  <a href="#sestava" class="btn">Sestava</a>
+</nav></div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Návrh sestavy · Zákazník 2</p>
+    <h1>Volt<span>forge</span></h1>
+    <p class="lead">Herní počítač pro Honzu Berana. Chtěl nejlepší sestavu, jakou jde koupit za 50 000 Kč. Hlavní je co nejvíc fps na monitoru 1440p.</p>
+  </div>
+  <div class="budget">
+    <p class="eyebrow">Cena sestavy</p>
+    <div class="big num"><span id="total">49 055</span><small>Kč</small></div>
+    <div class="meter" role="img" aria-label="Využito 98 procent rozpočtu"><i id="meter"></i></div>
+    <dl class="num">
+      <dt>Rozpočet zákazníka</dt><dd>50 000 Kč</dd>
+      <dt>Rozdíl</dt><dd id="diff">945 Kč</dd>
+    </dl>
+  </div>
+</div></div>
+
+<section id="zadani"><div class="wrap">
+  <p class="eyebrow">Co zákazník chce</p>
+  <h2>Zadání</h2>
+  <p class="persona"><span><b>Honza Beran</b>, student, 16 let</span><span>nadšený hráč</span><span>peníze si našetřil a rodiče přidali</span></p>
+  <dl class="brief">
+    <div><dt>Hry</dt><dd>Counter-Strike 2, Fortnite, Valorant, občas Cyberpunk 2077. Chce co nejvíc fps.</dd></div>
+    <div class="key"><dt>Rozpočet</dt><dd>Celkem 50 000 Kč.</dd></div>
+    <div class="key"><dt>Monitor</dt><dd>27″, 1440p, 165 Hz, vstupy DisplayPort a HDMI.</dd></div>
+    <div class="key"><dt>Disky</dt><dd>Má starý SSD 1 TB (M.2 NVMe). Dohromady chce aspoň 2 TB na hry.</dd></div>
+    <div class="key"><dt>Umístění a hluk</dt><dd>V pokoji, kde spí. V noci nesmí hučet.</dd></div>
+    <div><dt>Vzhled</dt><dd>Skříň se skleněnou bočnicí a trochu RGB, bez přehánění. Černá nebo bílá.</dd></div>
+    <div class="key"><dt>Budoucnost</dt><dd>Za 2–3 roky vyměnit grafiku za lepší, bez výměny celého počítače.</dd></div>
+    <div><dt>Příslušenství</dt><dd>Klávesnici, myš i sluchátka má.</dd></div>
+    <div><dt>Operační systém</dt><dd>Potřebuje koupit Windows 11, stačí Home.</dd></div>
+    <div><dt>Internet</dt><dd>Zásuvka na kabel u stolu, Wi-Fi nepotřebuje.</dd></div>
+    <div><dt>Streamování</dt><dd>Nestreamuje.</dd></div>
+    <div><dt>Priorita</dt><dd>Hlavně fps, světýlka jsou bonus. Když se má škrtat, tak RGB.</dd></div>
+  </dl>
+</div></section>
+
+<section id="sestava"><div class="wrap">
+  <p class="eyebrow">Co jsme vybrali</p>
+  <h2>Sestava</h2>
+  <div class="parts" id="parts"></div>
+  <div class="sum"><b>Celkem</b><span class="num" id="sum2"></span></div>
+</div></section>
+
+<section id="rozpocet"><div class="wrap">
+  <p class="eyebrow">Kam jdou peníze</p>
+  <h2>Rozpočet po částech</h2>
+  <div class="bars" id="bars"></div>
+</div></section>
+
+<section id="kontrola"><div class="wrap">
+  <p class="eyebrow">Zadání proti sestavě</p>
+  <h2>Splnili jsme, co zákazník řekl?</h2>
+  <div class="checks">
+    <div class="check"><b>Rozpočet 50 000 Kč</b><span>Sestava stojí 49 055 Kč, takže zbývá 945 Kč.</span></div>
+    <div class="check"><b>Hry a fps</b><span>Procesor s 3D V-Cache je stavěný na vysoké fps ve hrách typu CS2 a Valorant. Radeon RX 9070 má dost výkonu i na Cyberpunk.</span></div>
+    <div class="check"><b>Monitor 1440p, 165 Hz</b><span>RX 9070 má 16 GB paměti a je laděná právě pro 1440p. Má výstupy DisplayPort i HDMI, stejně jako monitor.</span></div>
+    <div class="check"><b>Aspoň 2 TB na hry</b><span>Nový SSD 1 TB plus starý SSD 1 TB z minulého PC. Základní deska má dva sloty M.2, takže se vejdou oba.</span></div>
+    <div class="check"><b>Ticho v noci</b><span>Procesor má TDP jen 65 W a hřeje málo. Chladič Arctic Freezer 36 je v recenzích chválený i za tichý chod.</span></div>
+    <div class="check"><b>Skleněná skříň, trochu RGB</b><span>Černá skříň Deepcool CG330 3F má skleněnou bočnici a tři ARGB ventilátory. Žádné další RGB jsme nekoupili.</span></div>
+    <div class="check"><b>Výměna grafiky za 2–3 roky</b><span>Deska se socketem AM5, zdroj 850 W s rezervou a skříň pro grafiky do 410 mm. Stačí vyměnit jen grafickou kartu.</span></div>
+    <div class="check"><b>Windows 11 Home</b><span>Je v sestavě za 3 490 Kč. Klávesnici, myš a sluchátka Honza už má, proto je nekupujeme.</span></div>
+    <div class="check"><b>Kabelový internet</b><span>Deska má síťovou kartu 2,5 GbE s portem RJ-45. Wi-Fi jsme neplatili.</span></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>Školní úkol: Návrh sestavy pro zákazníka 2, Honzu Berana. Ceny jsou z našeho zadávacího listu.</p>
+  <p>Odkaz „Detail“ vede na stránku výrobce nebo obchodu. „Hledat na Alze“ otevře vyhledávání modelu v obchodě, aktuální cena se může lišit.</p>
+</div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
